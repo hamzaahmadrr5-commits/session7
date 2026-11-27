@@ -1,0 +1,93 @@
+body {
+    background-color: #F1F5F9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 15px;
+}
+
+.container {
+    max-width: 450px;
+    margin: 50px auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    color: #0F172A;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #64748B;
+    line-height: 1.7;
+    margin: 8px 0;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: right;
+    box-sizing: border-box;
+}
+
+h2 {
+    color: #0F172A;
+    font-size: 24px;
+    margin: 14px 0 8px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+button {
+    color: #FFFFFF;
+    border: none;
+    border-radius: 5px;
+    padding: 9px 22px;
+    margin-top: 8px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+
+.blue {
+    border-right: 4px solid #0369A1;
+}
+
+.blue .badge {
+    background-color: #E0F2FE;
+    color: #0369A1;
+}
+
+.blue button {
+    background-color: #0369A1;
+}
+
+
+.green {
+    border-right: 4px solid #15803D;
+}
+
+.green .badge {
+    background-color: #DCFCE7;
+    color: #15803D;
+}
+
+.green button {
+    background-color: #15803D;
+}
