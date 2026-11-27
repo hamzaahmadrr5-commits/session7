@@ -1,0 +1,82 @@
+:root {
+    --brand: #6D28D9;
+}
+
+body {
+    background-color: #F5F3FF;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 15px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid #DDD6FE;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(109, 40, 217, 0.12);
+    box-sizing: border-box;
+}
+
+.badge {
+    background-color: #EDE9FE;
+    color: var(--brand);
+    padding: 6px 22px;
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+h1 {
+    color: #1F2937;
+    font-size: 28px;
+    margin: 16px 0;
+}
+
+.price {
+    color: var(--brand);
+    font-size: 44px;
+    font-weight: bold;
+    margin: 10px 0 4px;
+}
+
+.description {
+    color: #6B7280;
+    font-size: 16px;
+    margin: 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #DDD6FE;
+    margin: 20px 5px 12px;
+}
+
+.details {
+    color: #1F2937;
+    font-size: 17px;
+    font-weight: bold;
+}
+
+.details p {
+    margin: 12px 0;
+}
+
+.booking {
+    background-color: var(--brand);
+    color: #FFFFFF;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 12px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
