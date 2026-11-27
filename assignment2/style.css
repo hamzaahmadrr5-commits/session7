@@ -58,8 +58,8 @@ hr {
 
 .details {
     color: #1F2937;
-    font-size: 17px;
-    font-weight: bold;
+    font-size: 22px;
+    
 }
 
 .details p {
@@ -74,8 +74,8 @@ hr {
     border: none;
     border-radius: 8px;
     font-family: inherit;
-    font-size: 20px;
-    font-weight: bold;
+    font-size: 26px;
+    
     margin-top: 12px;
     box-sizing: border-box;
     cursor: pointer;
